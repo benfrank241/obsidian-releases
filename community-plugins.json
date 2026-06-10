@@ -32296,5 +32296,12 @@
     "author": "msjang",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Open, create, and edit HWP/HWPX files directly in Obsidian using rhwp.",
     "repo": "msjang/obsidian-rhwp-editor"
+  },
+  {
+    "id": "hindsight",
+    "name": "Hindsight",
+    "author": "Vectorize",
+    "description": "Ground your AI agents on your vault. Sync notes into Hindsight memory and chat with an agent that cites your notes — Obsidian stays the source of truth.",
+    "repo": "vectorize-io/hindsight-obsidian"
   }
 ]
