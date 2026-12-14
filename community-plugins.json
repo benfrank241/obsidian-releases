@@ -32085,7 +32085,7 @@
     "name": "Hindsight",
     "author": "Vectorize",
     "description": "Sync your notes into a Hindsight memory bank and chat with an AI agent that answers from your vault and cites the source notes. Obsidian stays your single source of truth. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "vectorize-io/hindsight-obsidian"
+    "repo": "hindsightai/hindsight-obsidian"
   },
   {
     "id": "tandem-comments",
